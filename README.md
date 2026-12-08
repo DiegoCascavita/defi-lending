@@ -6,6 +6,14 @@ Overcollateralized lending market with deposit / borrow / repay / withdraw, liqu
 
 Repo: [github.com/DiegoCascavita/defi-lending](https://github.com/DiegoCascavita/defi-lending)
 
+## Demo
+
+Cascade walkthrough — supply, borrow, and health factor on the Cascade Lend desk (hosted on the [defi-dapp](https://github.com/DiegoCascavita/defi-dapp) release; not committed here).
+
+<video src="https://github.com/DiegoCascavita/defi-dapp/releases/download/cascade-demo-en-slides/cascade-demo-en-slides.mp4" controls width="100%"></video>
+
+[Watch / Download .mp4](https://github.com/DiegoCascavita/defi-dapp/releases/download/cascade-demo-en-slides/cascade-demo-en-slides.mp4)
+
 ---
 
 ## Cascade Suite
