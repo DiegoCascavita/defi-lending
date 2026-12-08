@@ -8,11 +8,13 @@ Repo: [github.com/DiegoCascavita/defi-lending](https://github.com/DiegoCascavita
 
 ## Demo
 
+<video controls width="100%">
+  <source src="https://github.com/DiegoCascavita/defi-dapp/releases/download/cascade-demo-en-slides/cascade-demo-en-slides.mp4" type="video/mp4">
+</video>
+
 Cascade walkthrough — supply, borrow, and health factor on the Cascade Lend desk (hosted on the [defi-dapp](https://github.com/DiegoCascavita/defi-dapp) release; not committed here).
 
-<video src="https://github.com/DiegoCascavita/defi-dapp/releases/download/cascade-demo-en-slides/cascade-demo-en-slides.mp4" controls width="100%"></video>
-
-[Watch / Download .mp4](https://github.com/DiegoCascavita/defi-dapp/releases/download/cascade-demo-en-slides/cascade-demo-en-slides.mp4)
+[Download .mp4](https://github.com/DiegoCascavita/defi-dapp/releases/download/cascade-demo-en-slides/cascade-demo-en-slides.mp4)
 
 ---
 
