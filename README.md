@@ -1,4 +1,4 @@
-# DeFi Lending
+﻿# DeFi Lending
 
 Overcollateralized lending market with deposit / borrow / repay / withdraw, liquidations, and a **dual oracle** (Chainlink AggregatorV3 primary + Pyth-style secondary with deviation check). Foundry coverage: unit + fuzz + invariants + optional fork tests.
 
@@ -10,7 +10,7 @@ Repo: [github.com/DiegoCascavita/defi-lending](https://github.com/DiegoCascavita
 
 [![Cascade demo](./media/demo-poster.jpg)](https://github.com/DiegoCascavita/defi-dapp/releases/download/cascade-demo-en-slides/cascade-demo-en-slides.mp4)
 
-Cascade walkthrough — supply, borrow, and health factor on the Cascade Lend desk. Click the preview to open the full .mp4 (hosted on the [defi-dapp](https://github.com/DiegoCascavita/defi-dapp) release; not committed here).
+Updated Cascade walkthrough — supply, borrow, and health factor on the Cascade Lend desk. Click the preview to open the full .mp4 (hosted on the [defi-dapp](https://github.com/DiegoCascavita/defi-dapp) release; not committed here).
 
 
 ---
